@@ -1,0 +1,26 @@
+{
+  "coverageDirectory": "../coverage",
+  "extensionsToTreatAsEsm": [
+    ".ts"
+  ],
+  "moduleFileExtensions": [
+    "js",
+    "jsx",
+    "ts",
+    "tsx",
+    "json"
+  ],
+  "rootDir": "src",
+  "testMatch": [
+    "**/*.spec.ts"
+  ],
+  "transform": {
+    "^.+\\.ts?$": [
+      "ts-jest",
+      {
+        "useESM": true
+      }
+    ]
+  },
+  "verbose": true
+}
